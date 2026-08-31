@@ -40,17 +40,6 @@ The processed protected area disturbance metrics and attribution datasets (`.csv
 
 This project is implemented in **Python 3.9**. Compatibility with Python 3.9+ is recommended.
 
-### 1. Clone the repository
-```bash
-git clone [https://github.com/Charm-ghao/PA-Forest-Disturbance.git](https://github.com/Charm-ghao/PA-Forest-Disturbance.git)
-cd PA-Forest-Disturbance
-
-conda create -n pa_forest python=3.9 -y
-conda activate pa_forest
-
-conda install -c conda-forge cartopy shapely geopandas -y
-pip install -r requirements.txt
-
 pandas>=1.5.0
 numpy>=1.22.0
 matplotlib>=3.6.0
@@ -59,9 +48,4 @@ pymannkendall>=1.4.2
 openpyxl>=3.0.10
 scipy>=1.9.0
 
-@article{zhao2026climate,
-  title={Climate-related forest disturbances increasingly shape protected areas worldwide},
-  author={Zhao, Chuanwu and Zhao, Huijie and Pan, Yaozhong and Yang, Dongkai and Jing, Guifei and Zhao, Liu and Wu, Hanyi and Zhao, Feng and Seidl, Rupert},
-  journal={Nature Communications},
-  year={2026}
-}
+
